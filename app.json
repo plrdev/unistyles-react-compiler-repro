@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "unistyles-react-compiler-repro",
+    "slug": "unistyles-react-compiler-repro",
+    "version": "1.0.0",
+    "scheme": "unistylesreactcompilerrepro",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "newArchEnabled": true
+          },
+          "android": {
+            "newArchEnabled": true
+          }
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.unistylesreactcompilerrepro"
+    },
+    "android": {
+      "package": "com.yourcompany.unistylesreactcompilerrepro"
+    }
+  }
+}
