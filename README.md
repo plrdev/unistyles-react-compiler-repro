@@ -69,6 +69,12 @@ npm start
 
 In the screenshot above, you can see the broken state where the "Broken Icon" displays with a stale color while the "Working Icon" and "StyleSheet Icon" correctly reflect the current theme.
 
+**Video Demonstration:**
+
+https://github.com/user-attachments/assets/broken-state-demo.mp4
+
+The video shows the theme being toggled multiple times. Notice how the Working Icon and StyleSheet Icon change colors correctly with each toggle, while the Broken Icon remains stuck with the same color, demonstrating the memoization issue.
+
 ### The Incompatibility
 
 **React Compiler does not recognize Unistyles' Proxy-based subscriptions as reactive dependencies.**
